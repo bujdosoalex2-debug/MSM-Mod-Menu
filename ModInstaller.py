@@ -9,7 +9,6 @@ GameBanana and use only supported installation methods.
 from __future__ import annotations
 
 import re
-import sys
 import webbrowser
 from urllib.parse import urlparse
 
